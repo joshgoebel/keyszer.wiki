@@ -3,7 +3,9 @@
 Due to the inherently flexible nature of an app written in Python, there will be numerous different possible solutions to making the usage of a utility like keyszer simpler for the end user. New functions can simply be included in the "config" file, which is just another Python file. This page will list some examples. 
 
 
-## Example: Case Insensitive Match for WM_CLASS and/or WM_NAME
+## Easily Matching Windows 
+
+*Case Insensitive Match for WM_CLASS and/or WM_NAME*
 
 This function asks for a string or regex pattern to be used to match on WM_CLASS (cls) and/or WM_NAME (nm). Input and window properties are both casefolded so the match becomes case insensitive. 
 
