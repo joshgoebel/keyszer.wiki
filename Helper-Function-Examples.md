@@ -1,5 +1,3 @@
-# Helper Function Examples
-
 Due to the inherently flexible nature of an app written in Python, there will be numerous different possible solutions to making the usage of a utility like keyszer simpler for the end user. New functions can simply be included in the "config" file, which is just another Python file. This page will list some examples. 
 
 
