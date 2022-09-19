@@ -64,17 +64,28 @@ def isWindow(cls, nm, case='i'):
 ### Usage examples as a "when = " argument: 
 
 ```python
-}, when = isWindow("^SpaceFM$", "Find Files"))
+# Flagging WM_NAME as inverse "not" match with (?!pattern) syntax.
+# Matches all windows of Transmission-gtk app except the main app window. 
+}, when = isWindow("^Transmission-gtk$", "(?!^Transmission$)"))
 
+# WM_CLASS is "SpaceFM", WM_NAME is "Find Files". Case insensitive (default).
+}, when = isWindow("^SpaceFM$", "^Find Files$"))
+
+# WM_CLASS is "SpaceFM, no WM_NAME provided. Case insensitive (default).
 }, when = isWindow("^SpaceFM$", None))
 
+# WM_CLASS is not provided, WM_NAME is "Find Files". Case insensitive (default).
 }, when = isWindow(None, "Find Files"))
 
+# Using named parameters in default order.
 }, when = isWindow(cls = "^SpaceFM$", nm = "Find Files"))
 
+# Using named parameters in non-default order.
 }, when = isWindow(nm = "Find Files", cls = "^SpaceFM$"))
 
-}, when = isWindow("DolPhin","SeArch"), 'i')  # case insensitive (default)
+# Including the optional "case" parameter. Case insensitive (default).
+}, when = isWindow("DolPhin","SeArch", 'i')
 
-}, when = isWindow("Dolphin","Search"), 's')  # case sensitive matching
+# Setting the option "case" parameter to case sensitive matching. 
+}, when = isWindow("Dolphin","Search", 's')  # case sensitive matching
 ```
