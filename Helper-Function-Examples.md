@@ -24,7 +24,7 @@ mylist = [
 ]
 ```
 
-Using this trick of defining the parameter names as strings in the same file can allow the 'keys:' in any lists of dicts to be used without quotes. (The parameters that take strings will still need their values quoted. Bools, variables or lists used as values should not be quoted, of course.)  
+Using this trick of defining the parameter names as strings in the same file can allow the `keys:` in any lists of dicts to be used without quotes. (The parameters that take strings will still need their values quoted. Bools, variables or lists used as values should not be quoted, of course.)  
 
 ```py
 cls = 'cls' # key label for matchProps() arg to match: wm_class
