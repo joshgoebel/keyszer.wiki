@@ -7,9 +7,9 @@ Due to the inherently flexible nature of an app written in Python, there will be
 
 This function allows access to any of the available window/context properties, in any combination:
 
-* wm_class (obtained with xprop WM_CLASS)
-* wm_name (obtained with xprop _NET_WM_NAME)
-* device_name (obtained with keyszer --list-devices)
+* wm_class (obtained with `xprop WM_CLASS`)
+* wm_name (obtained with `xprop _NET_WM_NAME`)
+* device_name (obtained with `keyszer --list-devices`)
 * capslock_on (bool)
 * numlock_on (bool)
 
