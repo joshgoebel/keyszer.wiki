@@ -47,7 +47,7 @@ mylist = [
 ]
 ```
 
-Further usage examples: 
+### Usage examples as a "when = " argument: 
 
 ```py
 keymap("test keymap", {
