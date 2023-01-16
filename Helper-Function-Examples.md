@@ -1,7 +1,7 @@
 Due to the inherently flexible nature of an app written in Python, there will be numerous different possible solutions to making the usage of a utility like keyszer simpler for the end user. New functions can simply be included in the "config" file, which is just another Python file. This page will list some examples. 
 
 
-## Matching Multiple Window/Context Properties Together
+## 1. Matching Multiple Window/Context Properties Together
 
 ### Function: matchProps()
 
@@ -218,7 +218,7 @@ def matchProps(
 
     return _matchProps
 ```
-## Match Window Class and Name together 
+## 2. Match Only Window Class and Name together 
 
 *Case Insensitive or Case Sensitive Matching for WM_CLASS and/or WM_NAME*
 
